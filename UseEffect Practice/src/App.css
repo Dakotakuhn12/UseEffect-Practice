@@ -1,0 +1,170 @@
+.scoreboard-page {
+  width: 100%;
+  min-height: 100svh;
+  background:
+    linear-gradient(120deg, rgba(30, 64, 175, 0.08), transparent 34%),
+    linear-gradient(240deg, rgba(220, 38, 38, 0.08), transparent 30%),
+    var(--bg);
+}
+
+.scoreboard-header {
+  padding: 40px 24px 18px;
+}
+
+.eyebrow {
+  margin-bottom: 6px;
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+}
+
+.container {
+  padding: 0 24px 48px;
+}
+
+.scoreboard {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.date-picker {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: var(--text-h);
+  font-weight: 700;
+}
+
+.date-picker input {
+  min-width: 190px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px 14px;
+  color: var(--text-h);
+  background: var(--surface);
+  font: inherit;
+  box-shadow: var(--shadow-soft);
+}
+
+.competition-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 18px;
+  text-align: left;
+}
+
+.competition {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px;
+  background: var(--surface);
+  box-shadow: var(--shadow-soft);
+}
+
+.competition-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.teams {
+  display: grid;
+  gap: 12px;
+}
+
+.team {
+  display: grid;
+  grid-template-columns: 68px 1fr;
+  align-items: center;
+  gap: 14px;
+  min-height: 86px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px;
+  background: var(--team-bg);
+}
+
+.team-winner {
+  border-color: rgba(22, 163, 74, 0.42);
+  background: var(--winner-bg);
+}
+
+.team-logo-frame {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 8px;
+  background: var(--logo-bg);
+}
+
+.team-logo {
+  max-width: 50px;
+  max-height: 50px;
+  object-fit: contain;
+}
+
+.team-logo-fallback {
+  color: var(--text-h);
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.team-details h3 {
+  margin: 0;
+  color: var(--text-h);
+  font-size: 18px;
+  line-height: 1.2;
+}
+
+.winner-label {
+  display: inline-flex;
+  margin-top: 8px;
+  border-radius: 999px;
+  padding: 4px 9px;
+  color: var(--winner-text);
+  background: var(--winner-pill);
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.status-message {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 18px;
+  color: var(--text-h);
+  background: var(--surface);
+  box-shadow: var(--shadow-soft);
+}
+
+.error-message {
+  color: #b91c1c;
+}
+
+@media (max-width: 640px) {
+  .scoreboard-header {
+    padding: 28px 18px 12px;
+  }
+
+  .container {
+    padding: 0 14px 32px;
+  }
+
+  .competition-grid {
+    grid-template-columns: 1fr;
+  }
+}
